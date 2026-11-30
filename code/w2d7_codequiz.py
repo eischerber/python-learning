@@ -20,7 +20,9 @@
 # print(greet("葵", "晚安"))
 # print(greet())
 # 【你的预测】（两行输出）：
-#
+#葵
+#葵 晚安
+#同学 早上好
 # 【实际输出】
 print("== Q1 ==")
 def greet(name="同学", word="早上好"):
@@ -36,7 +38,7 @@ print(greet())
 # change()
 # print(x)
 # 【你的预测】（一行输出）：
-#
+#x = 10
 # 【实际输出】
 print("== Q2 ==")
 x = 10
@@ -51,7 +53,7 @@ print(x)
 # lo, hi = min_max([3, 7, 1, 9])
 # print(lo, hi)
 # 【你的预测】（一行输出）：
-#
+#1 9
 # 【实际输出】
 print("== Q3 ==")
 def min_max(nums):
@@ -77,7 +79,7 @@ print("主程序开始")
 # result = sorted(data, key=lambda p: p[1])
 # print(result)
 # 【你的预测】（一行输出）：
-#
+#c1 b2 a3
 # 【实际输出】
 print("== Q5 ==")
 data = [("b", 2), ("a", 3), ("c", 1)]
