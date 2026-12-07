@@ -31,7 +31,8 @@ FAKE_FILES = [
     "片段.mp4",
     "README",          # 无扩展名 —— 边界测试
     "data.tar.gz",     # 双扩展名 —— splitext 只认最后一个（.gz）
-    "音乐.mp3",        # 不在分类表 —— 归"其他"
+    "音乐.mp3", 
+               
 ]
 
 
